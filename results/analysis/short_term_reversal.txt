@@ -1,0 +1,33 @@
+--- hold 1 days, buy 40 biggest losers; book replaced 86% per rebalance, 252 rebalances/yr
+    gross edge over EW universe: 6.9%/yr, t 2.18; breakeven cost 1.6 bp per side
+               CAGR%  Sharpe  maxDD%
+gross          24.98    1.04   48.43
+net 2bp/side   14.58    0.68   48.77
+net 5bp/side    0.56    0.15   58.88
+net 10bp/side -19.11   -0.74   97.57
+net 20bp/side -47.69   -2.52  100.00
+EW universe    18.35    1.03   38.36
+SPY            13.65    0.83   33.72
+    gross edge over EW by year %: 2010:7 2011:-11 2012:14 2013:13 2014:-5 2015:-0 2016:3 2017:-3 2018:13 2019:7 2020:15 2021:-15 2022:4 2023:16 2024:20 2025:7 2026:33
+--- hold 5 days, buy 40 biggest losers; book replaced 88% per rebalance, 50 rebalances/yr
+    gross edge over EW universe: 6.6%/yr, t 2.36; breakeven cost 7.5 bp per side
+               CAGR%  Sharpe  maxDD%
+gross          24.35    1.04   49.29
+net 2bp/side   22.18    0.96   49.46
+net 5bp/side   19.00    0.85   49.70
+net 10bp/side  13.87    0.66   50.20
+net 20bp/side   4.25    0.29   54.15
+EW universe    17.97    1.06   36.22
+SPY            13.46    0.87   31.72
+    gross edge over EW by year %: 2010:18 2011:5 2012:8 2013:7 2014:2 2015:-2 2016:6 2017:10 2018:7 2019:-3 2020:28 2021:-3 2022:15 2023:5 2024:0 2025:6 2026:6
+--- hold 21 days, buy 40 biggest losers; book replaced 88% per rebalance, 12 rebalances/yr
+    gross edge over EW universe: 3.4%/yr, t 1.21; breakeven cost 16.0 bp per side
+               CAGR%  Sharpe  maxDD%
+gross          20.64    0.97   35.75
+net 2bp/side   20.14    0.95   35.81
+net 5bp/side   19.39    0.93   35.88
+net 10bp/side  18.16    0.88   36.02
+net 20bp/side  15.73    0.78   36.28
+EW universe    18.21    1.23   20.61
+SPY            13.99    1.05   21.57
+    gross edge over EW by year %: 2010:4 2011:-9 2012:9 2013:-1 2014:-14 2015:-8 2016:17 2017:5 2018:-1 2019:3 2020:25 2021:10 2022:-6 2023:13 2024:-5 2025:6 2026:10

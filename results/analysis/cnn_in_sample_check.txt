@@ -1,0 +1,3 @@
+IN-SAMPLE 2009-2010 weekly IC 5d: 0.0494  t 5.72
+OUT-OF-SAMPLE corr of p5 with past 20d return: +0.001
+OUT-OF-SAMPLE corr of p5 with 20d volatility: -0.034

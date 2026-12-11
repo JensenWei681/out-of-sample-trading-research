@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+requests
+lxml
+yfinance
+alpaca-py
+torch
+matplotlib

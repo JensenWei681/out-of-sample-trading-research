@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+# Yahoo Finance price downloads are not redistributed; the scripts re-download them
+cache/*
+!cache/sp500.csv
+logs/
+state.json
+state_cnn.json
+STOP
+.env
